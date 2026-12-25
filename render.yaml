@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: india-estates-friends
+    runtime: node
+    region: singapore
+    plan: free
+    buildCommand: npm run build
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: "26.15.1"
+      - key: HOST
+        value: "0.0.0.0"
